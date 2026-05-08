@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Fresh ideas for every meal</p>
+        <h1>Recipe Finder</h1>
+      </div>
+      <button id="toggle-dark" class="icon-button" aria-label="Toggle theme">🌙</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="pill">Fast search</span>
+          <h2>Find colorful recipes with the ingredients you already have.</h2>
+          <p>Search by ingredient, explore a random meal, and save your favorites for later.</p>
+          <div class="hero-actions">
+            <a href="#search-section" class="primary-link">Start Searching</a>
+            <button type="button" class="secondary-button hero-random">Surprise Me!</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Popular ingredients</h3>
+          <div class="chip-row">
+            <span class="chip">Chicken</span>
+            <span class="chip">Rice</span>
+            <span class="chip">Tomato</span>
+            <span class="chip">Cheese</span>
+            <span class="chip">Egg</span>
+            <span class="chip">Potato</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="search-section" class="panel">
+        <div class="section-heading">
+          <h2>Search recipes</h2>
+          <p>Type an ingredient and get matching meals from the web.</p>
+        </div>
+        <div class="search-row">
+          <div class="input-wrap">
+            <input type="text" id="ingredient-input" placeholder="Enter ingredient(s)" autocomplete="off" />
+            <div id="suggestions"></div>
+          </div>
+          <button id="search-btn" class="primary-button">Search</button>
+          <button id="random-btn" class="secondary-button desktop-random">Surprise Me!</button>
+        </div>
+      </section>
+
+      <section id="favorites-section" class="panel">
+        <div class="section-heading">
+          <h2>Favorites</h2>
+          <p>Keep meals you want to make again.</p>
+        </div>
+        <div id="favorites-list" class="card-grid"></div>
+      </section>
+
+      <section id="results-section" class="panel">
+        <div class="section-heading">
+          <h2>Recipes</h2>
+          <p>Your results will appear here after a search.</p>
+        </div>
+        <div id="recipes-list" class="card-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal" class="hidden">
+    <div class="modal-content" id="modal-content"></div>
+    <button id="close-modal" class="close-button">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
